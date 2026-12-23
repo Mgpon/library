@@ -81,8 +81,6 @@
 
         }
 
-        #endregion
-
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.TextBox txtLogin;
         private System.Windows.Forms.TextBox txtPassword;
